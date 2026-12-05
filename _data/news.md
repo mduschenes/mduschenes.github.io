@@ -1,17 +1,18 @@
 ## News {#news}
+- **[December. 2026]** [Talk](assets/data/news/postdoc_quantum_machine_learning_talk_care_ai_2026.pdf) on *Quantum versus Classical Technologies* at CARE-AI Seminar (University of Guelph), and [Talk](assets/data/news/postdoc_moments_quantum_channels_talk_guelph_2026.pdf) on *Moments of Random Quantum Channels* at Mathematics \& Statistics Department Seminar (University of Guelph).
 - **[Sep. 2026]** [Started Postdoctoral Scholar Position](https://www.uoguelph.ca/mathstat) Working on development of analytical and numerical tools for understanding error correction in open quantum systems, in the Department of Mathematics and Statistics at the University of Guelph, with David Kribs.
 - **[Sep. 2026]** Paper "Moments of Quantum Channel Ensembles" published in [PRX Quantum](https://doi.org/10.1103/grdp-jph9).
 - **[Aug. 2026]** Paper "Distributions of Noisy Expectation Values over Sets of Measurement Operators" published as an *Editor's Suggestion* in [Phys. Rev. A](https://doi.org/10.1103/qp99-qqgy).
-- **[May. 2026]** [Defended PhD Thesis](assets/data/news/phd_thesis_talk.pdf) "Effects of Noise on Optimization, Statistics, and Simulation of Quantum Systems", for PhD in Physics (Quantum Information) available on [UWSpace](https://hdl.handle.net/10012/23660).
+- **[May. 2026]** [Defended PhD Thesis](assets/data/news/phd_thesis_talk_uw_2026.pdf) "Effects of Noise on Optimization, Statistics, and Simulation of Quantum Systems", for PhD in Physics (Quantum Information) available on [UWSpace](https://hdl.handle.net/10012/23660).
 - **[April. 2026]** Paper "Distributions of Noisy Expectation Values over Sets of Measurement Operators" posted on [arXiv](https://doi.org/10.48550/arXiv.2604.05973).
 - **[Nov. 2025]** Paper "Moments of quantum channel ensembles" posted on [arXiv](https://doi.org/10.48550/arXiv.2511.12700).
-- **[Nov. 2025]** Guest lectures on [Energy-Based Generative Modelling (RBM's)](https://pirsa.org/25110018) and [Dimensional Reduction (PCA,t-SNE)](assets/data/news/lecture_dimensional_reduction_code.py) for UW and PSI statistical physics courses (PHYS 449, PSI 602).
-- **[June. 2025]** [Talk](assets/data/news/phd_moments_quantum_channels_talk.pdf) on *Moments of Quantum Channels* at Quantum Information Conference (Benasque), and Antonio Acin group (ICFO - Barcelona).
+- **[Nov. 2025]** Guest lectures on [Energy-Based Generative Modelling (RBM's)](https://pirsa.org/25110018) and [Dimensional Reduction (PCA,t-SNE)](assets/data/news/phd_dimensional_reduction_code_uw_2025.py) for UW and PSI statistical physics courses (PHYS 449, PSI 602).
+- **[June. 2025]** [Talk](assets/data/news/phd_moments_quantum_channels_talk_benasque_2025.pdf) on *Moments of Quantum Channels* at Quantum Information Conference (Benasque), and Antonio Acin group (ICFO - Barcelona).
 - **[Sep-Dec. 2024]** TA for U Waterloo Course *PHYS 468 - Implementations of Quantum Information Processing*, and Contributor to Textbook [Building Quantum Computers](https://www.cambridge.org/highereducation/books/building-quantum-computers/6A73C509D3E0F5F0A566A11F6A566A90#overview)
-- **[Aug. 2024]** [Poster](assets/data/news/phd_expressivity_poster.pdf) on *Channel Expressivity Measures and their Operational Meaning* at CQIQC X.
+- **[Aug. 2024]** [Poster](assets/data/news/phd_expressivity_poster_cqiqc_2024.pdf) on *Channel Expressivity Measures and their Operational Meaning* at CQIQC X.
 - **[Jun. 2024]** Paper "Characterization of overparametrization in the simulation of realistic quantum systems" published in [Phys. Rev. A](https://doi.org/10.1103/PhysRevA.109.062607).
-- **[May. 2024]** [Talk](assets/data/news/phd_overparameterization_expressivity_talk.pdf) on *Overparameterization and Expressivity of Realistic Quantum Systems* at IBM-Zurich, Jens Eisert group (Freie Universität - Berlin), and Zoe Holmes group (EPFL).
-- **[Mar. 2024]** [Talk](assets/data/news/phd_expressivity_talk.pdf) on *Measures of Expressivity for Quantum Channels and their Operational Meaning* at APS March Meeting 2024.
+- **[May. 2024]** [Talk](assets/data/news/phd_overparameterization_expressivity_talk_europe_2024.pdf) on *Overparameterization and Expressivity of Realistic Quantum Systems* at IBM-Zurich, Jens Eisert group (Freie Universität - Berlin), and Zoe Holmes group (EPFL).
+- **[Mar. 2024]** [Talk](assets/data/news/phd_expressivity_talk_aps_2024.pdf) on *Measures of Expressivity for Quantum Channels and their Operational Meaning* at APS March Meeting 2024.
 - **[Jan-May. 2024]** TA for U Waterloo Course *PHYS 242 - Electricity and Magnetism I*
 - **[Sep. 2023]** Achieved PhD Candidacy via comprehensive written and oral examinations.
 - **[Jun.-Dec. 2023]** Internship at Los Alamos National Lab with Marco Cerezo and Diego Martin, on formalising the effects of noise in variational quantum algorithms.
